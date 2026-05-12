@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Common
+node_modules/
+dist/
+build/
+.env
